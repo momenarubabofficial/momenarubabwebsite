@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --mustard: #E3A73B;
+    --cream: #F7F4EC;
+    --teal: #3E6B63;
+    --navy: #1F2A2E;
+    --coral: #E4633F;
+  }
+
+  body {
+    background-color: var(--mustard);
+    color: var(--navy);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Fraunces', 'Plus Jakarta Sans', Georgia, serif;
+  }
+
+  .font-script {
+    font-family: 'Caveat', cursive;
+  }
+}
+
+/* Custom Utilities for Dribbble Frame & Visuals */
+.frame-wrapper {
+  background-color: #E3A73B;
+  padding: 16px;
+}
+@media (min-width: 640px) {
+  .frame-wrapper {
+    padding: 28px;
+  }
+}
+@media (min-width: 1024px) {
+  .frame-wrapper {
+    padding: 36px;
+  }
+}
+
+.canvas-container {
+  background-color: #F7F4EC;
+  border-radius: 20px;
+  min-height: calc(100vh - 72px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+}
+
+/* Custom Teal Organic Brushstroke SVG helper */
+.brushstroke-bg {
+  position: absolute;
+  top: -8%;
+  left: -10%;
+  width: 120%;
+  height: 115%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #E3A73B;
+}
+::-webkit-scrollbar-thumb {
+  background: #3E6B63;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1F2A2E;
+}
+
+/* ------------------------------------------------------------------
+   Urdu (RTL) typography
+   Unlayered on purpose so these beat Tailwind's utility layer.
+   Nastaliq script is tall and its letters join, so: no letter-spacing,
+   no uppercase, generous line-height, slightly larger tiny text.
+------------------------------------------------------------------- */
+html:lang(ur) body,
+html:lang(ur) h1,
+html:lang(ur) h2,
+html:lang(ur) h3,
+html:lang(ur) h4,
+html:lang(ur) .font-heading,
+html:lang(ur) .font-script,
+html:lang(ur) .font-sans,
+html:lang(ur) button,
+html:lang(ur) input,
+html:lang(ur) select,
+html:lang(ur) textarea {
+  font-family: 'Noto Nastaliq Urdu', 'Inter', serif;
+}
+
+html:lang(ur) body {
+  line-height: 2.1;
+}
+
+html:lang(ur) * {
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+html:lang(ur) h1,
+html:lang(ur) h2,
+html:lang(ur) h3,
+html:lang(ur) h4,
+html:lang(ur) .font-heading {
+  line-height: 1.9;
+  font-weight: 700;
+}
+
+html:lang(ur) h1 {
+  /* Nastaliq renders visually larger; tone the hero heading down a touch */
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+}
+
+html:lang(ur) p,
+html:lang(ur) li,
+html:lang(ur) blockquote,
+html:lang(ur) label,
+html:lang(ur) span,
+html:lang(ur) a,
+html:lang(ur) button {
+  line-height: 2;
+}
+
+html:lang(ur) .leading-none,
+html:lang(ur) .leading-tight,
+html:lang(ur) .leading-snug {
+  line-height: 1.8;
+}
+
+html:lang(ur) .font-script {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+html:lang(ur) .text-\[10px\] {
+  font-size: 12px;
+}
+
+html:lang(ur) .text-xs {
+  font-size: 0.8rem;
+}
+
+/* Phone numbers, emails and dates stay left-to-right inside RTL text */
+html:lang(ur) input[type="tel"],
+html:lang(ur) input[type="email"],
+html:lang(ur) input[type="date"],
+html:lang(ur) .ltr-nums {
+  direction: ltr;
+  text-align: right;
+  font-family: 'Inter', sans-serif;
+}
