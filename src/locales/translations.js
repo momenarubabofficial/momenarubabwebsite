@@ -129,7 +129,6 @@ export const translations = {
     },
     footer: {
       rights: "© 2026 Dr. Momena Rubab. All rights reserved.",
-      credit: "Design inspired by Orix Creative",
       backTop: "Back to Top",
     },
     modal: {
@@ -290,7 +289,6 @@ export const translations = {
     },
     footer: {
       rights: "© ۲۰۲۶ ڈاکٹر مومنہ رباب۔ جملہ حقوق محفوظ ہیں۔",
-      credit: "ڈیزائن: Orix Creative سے ماخوذ",
       backTop: "اوپر جائیں",
     },
     modal: {

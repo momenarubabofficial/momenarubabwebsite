@@ -25,12 +25,9 @@ export default function Footer({ t, lang }) {
           </div>
         </div>
 
-        {/* Center: Copyright & Orix Creative Credit */}
-        <div className="text-center text-xs text-[#1F2A2E]/70 space-y-1">
+        {/* Center: Copyright */}
+        <div className="text-center text-xs text-[#1F2A2E]/70">
           <p>{t.footer.rights}</p>
-          <p className="text-[11px] opacity-75">
-            {t.footer.credit}
-          </p>
         </div>
 
         {/* Right: Scroll to Top Button */}
